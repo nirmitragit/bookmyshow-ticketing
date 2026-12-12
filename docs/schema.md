@@ -1,5 +1,3 @@
-Written for: engineers reviewing this submission.
-
 # P1: Schema, normal forms and locking
 
 The schema is in [sql/01_schema.sql](../sql/01_schema.sql). Sample rows are in [sql/02_sample_data.sql](../sql/02_sample_data.sql). The constraint tests are in [sql/05_constraint_checks.sql](../sql/05_constraint_checks.sql). Everything runs on MySQL 8.0 (checked on `mysql:8.0`).
